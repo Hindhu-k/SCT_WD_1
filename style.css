@@ -1,0 +1,18 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+
+nav {
+    position: fixed; /* Fixed position as required */
+    top: 0; width: 100%; padding: 20px;
+    display: flex; justify-content: space-around;
+    transition: 0.4s; background: transparent;
+}
+
+/* Style for when we scroll */
+nav.scrolled { background: #333; color: white; padding: 10px 20px; }
+
+nav ul { display: flex; list-style: none; }
+nav ul li { margin: 0 15px; }
+nav ul li a { text-decoration: none; color: inherit; font-weight: bold; }
+
+/* Hover effect as required */
+nav ul li a:hover { color: #00bcd4; }
